@@ -1,0 +1,26 @@
+#  Problem Statement
+
+The Grocery Store Management System project is designed to simulate real-world retail business operations using SQL and relational database concepts.
+
+Retail businesses generate large amounts of data related to customers, products, suppliers, employees, and sales transactions. Managing this data efficiently is important for tracking business performance, improving operational efficiency, and making data-driven decisions.
+
+This project focuses on designing and implementing a relational database system for a grocery store. The database stores information about customers, products, suppliers, employees, orders, and order details. Using SQL queries, the project performs analysis to extract meaningful business insights.
+
+The main objectives of this project are:
+
+- To design a structured relational database using SQL
+- To manage and organize grocery store data efficiently
+- To analyze customer purchasing behavior
+- To evaluate product and sales performance
+- To identify top customers, products, suppliers, and employees
+- To generate business insights using SQL queries
+
+The project also demonstrates the use of:
+- Table relationships
+- Primary and foreign keys
+- Joins
+- Aggregation functions
+- Filtering and sorting
+- Subqueries and analytical queries
+
+This project helps in understanding how SQL can be used in real-world business scenarios for data management and business analysis.
